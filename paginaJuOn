@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ju-on: The Grudge (2000)</title>
+</head>
+<body>
+    <h1>Ju-on: The Grudge (2000)</h1>
+    
+    <img src="https://m.media-amazon.com/images/M/MV5BZmM1ZDZkMjQtODgwMi00MmJjLWIyOTgtYjVlY2YwZWEyMjZkXkEyXkFqcGdeQXVyMTQxNzMzNDI@._V1_.jpg" alt="Póster de la película Ju-on: The Grudge" width="300">
+    
+    <p>Ju-on: The Grudge es una película de terror japonesa dirigida por Takashi Shimizu y estrenada en el año 2000. Es la tercera entrega de la serie Ju-on pero la primera en recibir un estreno cinematográfico.</p>
+    
+    <h1>Argumento</h1>
+    <p>La película sigue una estructura no lineal, contando la historia de una maldición que se genera cuando alguien muere en un estado de ira extrema. La maldición se perpetúa y afecta a todos los que entran en la casa embrujada donde ocurrieron los hechos originales.</p>
+    
+    <h1>Personajes principales</h1>
+    <ul>
+        <li>Kayako Saeki - El espíritu vengativo principal</li>
+        <li>Toshio Saeki - El fantasma del niño</li>
+        <li>Takeo Saeki - El asesino original</li>
+    </ul>
+    
+    <h1>Impacto cultural</h1>
+    <p>Ju-on se convirtió en un fenómeno cultural que revitalizó el género de terror japonés y generó numerosas secuelas, precuelas y un remake estadounidense titulado "The Grudge".</p>
+    
+    <h1>Enlaces relacionados</h1>
+    <ul>
+        <li><a href="https://www.imdb.com/title/tt0330500/" target="_blank">Página de IMDb</a></li>
+        <li><a href="https://es.wikipedia.org/wiki/Ju-on:_The_Grudge" target="_blank">Artículo en Wikipedia</a></li>
+        <li><a href="https://www.rottentomatoes.com/m/ju_on_the_grudge" target="_blank">Críticas en Rotten Tomatoes</a></li>
+    </ul>
+    
+    <p>© 2000 Ju-on Production Committee. Todos los derechos reservados.</p>
+</body>
+</html>
